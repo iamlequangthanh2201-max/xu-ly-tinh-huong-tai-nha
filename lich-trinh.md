@@ -160,22 +160,22 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L2-L3, bú trực tiếp 2-3 tiếng một lần
 
 **Lịch của bé:**
-- 06:00 | bu | Thức dậy, thay tã, bú mẹ cả hai bên (K16)
-- 06:45 | choi | Da kề da trên ngực bố hoặc mẹ 15-20 phút, nói chuyện với bé
+- 06:00 | bu | Thức dậy, thay tã, bú mẹ cả hai bên (K16) / Trò chuyện: Chào buổi sáng, gọi tên bé, kể "mẹ thay tã cho con nhé"
+- 06:45 | choi | Da kề da trên ngực bố hoặc mẹ 15-20 phút, nói chuyện với bé / Trò chuyện: Nhìn mắt bé, nói chậm, bắt chước tiếng "a, ư" rồi đợi bé đáp
 - 07:00 | ngu | Ngủ
 - 08:30 | bu | Thay tã, bú mẹ
 - 09:15 | vesinh | Lau mắt, mũi, rửa mặt, vệ sinh rốn (K8)
-- 09:30 | tam | Tắm lau người 5-10 phút lúc trời ấm, phòng kín gió. Tắm lau đến khi rụng rốn (K11)
+- 09:30 | tam | Tắm lau người 5-10 phút lúc trời ấm, phòng kín gió. Tắm lau đến khi rụng rốn (K11) / Trò chuyện: Báo trước từng việc: "Mẹ cởi áo cho con nhé", "Nước ấm đây"
 - 10:00 | ngu | Ngủ
 - 11:30 | bu | Thay tã, bú mẹ. Nếu bé ngủ quá 3 giờ ban ngày thì đánh thức bé dậy bú
 - 12:15 | ngu | Ngủ. Mẹ ngủ trưa cùng lúc, nhờ người trông
 - 14:30 | bu | Thay tã, bú mẹ
-- 15:15 | choi | Nằm sấp trên ngực bố mẹ 1-3 phút, cho xem tranh đen trắng (K15)
+- 15:15 | choi | Nằm sấp trên ngực bố mẹ 1-3 phút, cho xem tranh đen trắng (K15) / Trò chuyện: Kể về tranh, ánh sáng, tiếng động quanh bé
 - 15:30 | ngu | Ngủ
 - 17:30 | bu | Thay tã, bú mẹ. Chiều tối bé hay đòi bú liên tục nhiều cữ sát nhau, đây là bình thường
 - 18:15 | ngu | Giấc ngắn
 - 19:30 | bu | Bú mẹ cữ tối, thay tã
-- 20:15 | ngu | Ngủ đêm: phòng tối, quấn bé (K7), ru
+- 20:15 | ngu | Ngủ đêm: phòng tối, quấn bé (K7), ru / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 
 **Ban đêm:**
 - 20:30 | ngu | Mẹ: đi ngủ ngay sau cữ bú tối / Bố: trông bé, rửa bình, chuẩn bị tã, nước uống cho mẹ
@@ -218,21 +218,21 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L2-L3, bú hoặc hút 2-3 tiếng một lần
 
 **Lịch của bé:**
-- 06:00 | bu | Thức dậy, thay tã, bú mẹ cữ sáng
-- 06:45 | choi | Nói chuyện, nằm sấp trên ngực bố mẹ 2-3 phút
+- 06:00 | bu | Thức dậy, thay tã, bú mẹ cữ sáng / Trò chuyện: Chào buổi sáng, gọi tên bé, kể "mẹ thay tã cho con nhé"
+- 06:45 | choi | Nói chuyện, nằm sấp trên ngực bố mẹ 2-3 phút / Trò chuyện: Nhìn mắt bé, nói chậm, bắt chước tiếng "a, ư" rồi đợi bé đáp
 - 07:00 | ngu | Ngủ
 - 08:30 | bu | Thay tã, bú mẹ
-- 09:30 | tam | Tắm 5-10 phút (nếu rốn đã rụng), lau khô, vệ sinh mắt mũi (K11)
+- 09:30 | tam | Tắm 5-10 phút (nếu rốn đã rụng), lau khô, vệ sinh mắt mũi (K11) / Trò chuyện: Báo trước từng việc: "Mẹ cởi áo cho con nhé", "Nước ấm đây"
 - 10:00 | ngu | Ngủ
 - 11:30 | bu | Thay tã, bú mẹ
 - 12:15 | ngu | Ngủ. Mẹ ngủ trưa
 - 14:30 | bu | Thay tã, bú mẹ
-- 15:15 | choi | Nằm sấp chơi 2-3 phút, cho xem tranh đen trắng
+- 15:15 | choi | Nằm sấp chơi 2-3 phút, cho xem tranh đen trắng / Trò chuyện: Kể về tranh, ánh sáng, tiếng động quanh bé
 - 15:30 | ngu | Ngủ
 - 17:30 | bu | Thay tã, bú mẹ
 - 18:15 | ngu | Giấc ngắn
 - 19:45 | bu | Bú mẹ cữ tối thật no, cả hai bên
-- 20:30 | ngu | Ngủ đêm: phòng tối, quấn bé, tiếng ồn trắng
+- 20:30 | ngu | Ngủ đêm: phòng tối, quấn bé, tiếng ồn trắng / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 
 **Ban đêm:**
 - 20:30 | ngu | Mẹ: đi ngủ ngay sau cữ bú tối / Bố: trông bé, lấy sữa mẹ đã hút buổi sáng từ ngăn mát ra
@@ -273,23 +273,23 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L3, khoảng 3 tiếng một lần
 
 **Lịch của bé:**
-- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng
-- 07:00 | choi | Nằm sấp chơi 3-5 phút, nói chuyện, hát cho bé nghe
+- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng / Trò chuyện: Chào buổi sáng, gọi tên bé, kể "mẹ thay tã cho con nhé"
+- 07:00 | choi | Nằm sấp chơi 3-5 phút, nói chuyện, hát cho bé nghe / Trò chuyện: Nhìn mắt bé, nói chậm, bắt chước tiếng "a, ư" rồi đợi bé đáp
 - 07:45 | ngu | Giấc ngày 1
 - 09:30 | bu | Thay tã, bú mẹ
-- 10:00 | tam | Tắm 5-10 phút, lau khô, vệ sinh mắt mũi, mặc đồ
+- 10:00 | tam | Tắm 5-10 phút, lau khô, vệ sinh mắt mũi, mặc đồ / Trò chuyện: Báo trước từng việc: "Mẹ cởi áo cho con nhé", "Nước ấm đây"
 - 10:45 | ngu | Giấc ngày 2
 - 12:30 | bu | Thay tã, bú mẹ
 - 13:00 | choi | Chơi trên thảm, cho xem đồ vật tương phản
 - 13:45 | ngu | Giấc ngày 3
 - 15:30 | bu | Thay tã, bú mẹ
-- 16:00 | ngoai | Bế ra ban công hoặc đi dạo, tránh nắng gắt
+- 16:00 | ngoai | Bế ra ban công hoặc đi dạo, tránh nắng gắt / Trò chuyện: Kể về cây, gió, tiếng xe, tiếng chim
 - 16:45 | ngu | Giấc ngày 4, ngắn
 - 18:00 | bu | Thay tã, bú mẹ
 - 18:30 | choi | Chơi nhẹ. Đây là giờ bé hay quấy khóc chiều tối (A6)
 - 19:30 | ngu | Giấc ngắn chiều tối
 - 20:30 | bu | Bú mẹ cữ tối thật no, thay tã, massage nhẹ
-- 21:00 | ngu | Ngủ đêm: phòng tối, tiếng ồn trắng, quấn bé
+- 21:00 | ngu | Ngủ đêm: phòng tối, tiếng ồn trắng, quấn bé / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 
 **Ban đêm:**
 - 21:00 | ngu | Mẹ: đi ngủ / Bố: trông bé, chuẩn bị bình sữa mẹ
@@ -325,24 +325,24 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L3, khoảng 3 tiếng một lần
 
 **Lịch của bé:**
-- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng
-- 07:00 | choi | Nằm sấp 5-10 phút (chia nhiều lần), nói chuyện, chờ bé cười đáp
+- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng / Trò chuyện: Chào buổi sáng, gọi tên bé, kể "mẹ thay tã cho con nhé"
+- 07:00 | choi | Nằm sấp 5-10 phút (chia nhiều lần), nói chuyện, chờ bé cười đáp / Trò chuyện: Bé cười thì cười đáp lại, bắt chước tiếng bé
 - 08:00 | ngu | Giấc ngày 1
 - 09:30 | bu | Thay tã, bú mẹ
-- 10:00 | tam | Tắm, lau khô, thay đồ
+- 10:00 | tam | Tắm, lau khô, thay đồ / Trò chuyện: Báo trước từng việc: "Mẹ cởi áo cho con nhé", "Nước ấm đây"
 - 10:30 | choi | Soi gương, lắc xúc xắc nhẹ cho bé nhìn theo
 - 11:00 | ngu | Giấc ngày 2
 - 12:30 | bu | Thay tã, bú mẹ
-- 13:00 | choi | Chơi trên thảm, đọc sách tranh to
+- 13:00 | choi | Chơi trên thảm, đọc sách tranh to / Trò chuyện: Đọc sách tranh to, chỉ và gọi tên từng hình
 - 14:00 | ngu | Giấc ngày 3
 - 15:30 | bu | Thay tã, bú mẹ
-- 16:00 | ngoai | Đi dạo ngoài trời
+- 16:00 | ngoai | Đi dạo ngoài trời / Trò chuyện: Kể về cây, gió, tiếng xe, tiếng chim
 - 17:00 | ngu | Giấc ngày 4, ngắn 30-45 phút
 - 18:00 | bu | Thay tã, bú mẹ
 - 18:30 | choi | Chơi nhẹ, tắt bớt đèn, giảm tiếng ồn
 - 19:45 | vesinh | Lau người, thay tã, massage, mặc đồ ngủ
 - 20:00 | bu | Bú mẹ cữ tối thật no, trong phòng tối
-- 20:30 | ngu | Ngủ đêm
+- 20:30 | ngu | Ngủ đêm / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 
 **Ban đêm:**
 - 21:00 | ngu | Mẹ: đi ngủ / Bố: trông bé
@@ -377,22 +377,22 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L3, bắt đầu giãn dần nếu sữa ổn định
 
 **Lịch của bé:**
-- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng
-- 07:00 | choi | Nằm sấp, với đồ chơi treo, nói chuyện
+- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng / Trò chuyện: Chào buổi sáng, gọi tên bé, kể "mẹ thay tã cho con nhé"
+- 07:00 | choi | Nằm sấp, với đồ chơi treo, nói chuyện / Trò chuyện: Nhìn mắt bé, nói chậm, bắt chước tiếng "a, ư" rồi đợi bé đáp
 - 08:00 | ngu | Giấc ngày 1, khoảng 1-1,5 giờ
 - 09:30 | bu | Thay tã, bú mẹ
-- 10:00 | choi | Chơi trên thảm, đọc sách tranh
+- 10:00 | choi | Chơi trên thảm, đọc sách tranh / Trò chuyện: Đọc sách tranh to, chỉ và gọi tên từng hình
 - 11:15 | ngu | Giấc ngày 2
 - 12:45 | bu | Thay tã, bú mẹ
-- 13:15 | ngoai | Đi dạo ngoài trời
+- 13:15 | ngoai | Đi dạo ngoài trời / Trò chuyện: Kể về cây, gió, tiếng xe, tiếng chim
 - 14:30 | ngu | Giấc ngày 3
 - 16:00 | bu | Thay tã, bú mẹ
 - 16:30 | choi | Chơi, cho bé cầm đồ chơi nhẹ
 - 17:30 | ngu | Giấc ngắn 30-45 phút
 - 18:15 | choi | Chơi nhẹ, giảm ánh sáng
-- 18:45 | tam | Tắm tối, massage, mặc đồ ngủ: bắt đầu nếp đi ngủ
+- 18:45 | tam | Tắm tối, massage, mặc đồ ngủ: bắt đầu nếp đi ngủ / Trò chuyện: Báo trước từng việc: "Mẹ cởi áo cho con nhé", "Nước ấm đây"
 - 19:15 | bu | Bú mẹ cữ tối trong phòng tối
-- 19:45 | ngu | Ngủ đêm. Đặt bé xuống lúc còn hơi thức
+- 19:45 | ngu | Ngủ đêm. Đặt bé xuống lúc còn hơi thức / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 
 **Ban đêm:**
 - 21:30 | ngu | Mẹ: đi ngủ / Bố: chuẩn bị bình sữa mẹ
@@ -427,21 +427,21 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L3 đến L4, đang giãn dần
 
 **Lịch của bé:**
-- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng
-- 07:00 | choi | Nằm sấp, tập lẫy, với cầm đồ chơi
+- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng / Trò chuyện: Chào buổi sáng, giới thiệu người thân: "Đây là bà, đây là bố"
+- 07:00 | choi | Nằm sấp, tập lẫy, với cầm đồ chơi / Trò chuyện: Gọi tên màu sắc, hình dạng đồ chơi bé đang cầm
 - 08:30 | ngu | Giấc ngày 1
 - 10:00 | bu | Thay tã, bú mẹ
-- 10:30 | choi | Đọc sách, hát, chơi với gương
+- 10:30 | choi | Đọc sách, hát, chơi với gương / Trò chuyện: Xem sách tranh, hỏi rồi tự trả lời: "Con mèo đâu? Đây rồi!"
 - 12:00 | ngu | Giấc ngày 2
 - 13:30 | bu | Thay tã, bú mẹ
-- 14:00 | ngoai | Đi dạo ngoài trời
+- 14:00 | ngoai | Đi dạo ngoài trời / Trò chuyện: Chỉ và gọi tên: đèn, xe, cây, ghế
 - 15:30 | ngu | Giấc ngày 3
 - 16:30 | bu | Thay tã, bú mẹ
 - 17:15 | ngu | Giấc ngắn 30 phút (bỏ nếu bé đã ngủ ngày đủ)
 - 17:45 | choi | Chơi nhẹ
 - 18:30 | tam | Tắm tối, massage, mặc đồ ngủ
 - 18:50 | bu | Bú mẹ cữ tối
-- 19:15 | ngu | Ngủ đêm
+- 19:15 | ngu | Ngủ đêm / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 
 **Ban đêm:**
 - 22:00 | binh | Bố: bú mơ bằng bình sữa mẹ, đặt bé ngủ lại ngay, rồi đi ngủ / Mẹ: đi ngủ
@@ -475,20 +475,20 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L4, khoảng 4 tiếng một lần
 
 **Lịch của bé:**
-- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng
-- 07:00 | choi | Lẫy, cầm nắm, chơi trên thảm
+- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng / Trò chuyện: Chào buổi sáng, giới thiệu người thân: "Đây là bà, đây là bố"
+- 07:00 | choi | Lẫy, cầm nắm, chơi trên thảm / Trò chuyện: Gọi tên màu sắc, hình dạng đồ chơi bé đang cầm
 - 08:45 | ngu | Giấc ngày 1
-- 10:15 | binh | Thay tã, bú bình sữa mẹ do bà hoặc bố cho bú (tập như khi mẹ đi làm)
-- 10:45 | choi | Đọc sách, chơi ú òa
+- 10:15 | binh | Thay tã, bú bình sữa mẹ do bà hoặc bố cho bú (tập như khi mẹ đi làm) / Trò chuyện: Người cho bú bình nói chuyện, nhìn mắt bé
+- 10:45 | choi | Đọc sách, chơi ú òa / Trò chuyện: Chơi ú òa, bắt chước tiếng kêu con vật
 - 12:30 | ngu | Giấc ngày 2
 - 14:00 | bu | Thay tã, bú mẹ
-- 14:30 | ngoai | Đi dạo ngoài trời
+- 14:30 | ngoai | Đi dạo ngoài trời / Trò chuyện: Chỉ và gọi tên: đèn, xe, cây, ghế
 - 16:30 | ngu | Giấc ngày 3, ngắn 30-45 phút
 - 17:15 | bu | Thay tã, bú mẹ
 - 17:45 | choi | Chơi nhẹ
 - 18:30 | tam | Tắm tối, massage, mặc đồ ngủ
 - 18:50 | bu | Bú mẹ cữ tối trong phòng tối
-- 19:15 | ngu | Ngủ đêm
+- 19:15 | ngu | Ngủ đêm / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 
 **Ban đêm:**
 - 22:00 | binh | Bố: bú mơ bằng bình sữa mẹ, rồi đi ngủ / Mẹ: đi ngủ
@@ -522,19 +522,19 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L3 khi mới đi làm, sau 2-4 tuần chuyển L4
 
 **Lịch của bé:**
-- 06:30 | bu | Thức dậy, thay tã, bú mẹ trước khi mẹ đi làm
-- 07:00 | choi | Chơi trên thảm, tập ngồi có đỡ
+- 06:30 | bu | Thức dậy, thay tã, bú mẹ trước khi mẹ đi làm / Trò chuyện: Chào buổi sáng, giới thiệu người thân: "Đây là bà, đây là bố"
+- 07:00 | choi | Chơi trên thảm, tập ngồi có đỡ / Trò chuyện: Gọi tên màu sắc, hình dạng đồ chơi bé đang cầm
 - 08:45 | ngu | Giấc ngày 1
 - 10:15 | binh | Thay tã, bú bình sữa mẹ
-- 10:45 | choi | Đọc sách, chơi xúc xắc
-- 11:30 | an | Ăn dặm: 1-3 thìa bột, cháo rây hoặc rau củ nghiền, ngồi ghế ăn
+- 10:45 | choi | Đọc sách, chơi xúc xắc / Trò chuyện: Xem sách tranh, hỏi rồi tự trả lời: "Con mèo đâu? Đây rồi!"
+- 11:30 | an | Ăn dặm: 1-3 thìa bột, cháo rây hoặc rau củ nghiền, ngồi ghế ăn / Trò chuyện: Cho bé ngửi món ăn, gọi tên món: "Bí đỏ đây con"
 - 11:45 | vesinh | Lau miệng, rửa tay, chải răng nếu đã có răng
 - 12:15 | ngu | Giấc ngày 2
 - 13:45 | binh | Thay tã, bú bình sữa mẹ
-- 14:15 | ngoai | Đi dạo ngoài trời
+- 14:15 | ngoai | Đi dạo ngoài trời / Trò chuyện: Chỉ và gọi tên: đèn, xe, cây, ghế
 - 16:15 | ngu | Giấc ngày 3, ngắn
 - 17:30 | bu | Mẹ về: bú mẹ ngay
-- 18:00 | choi | Chơi với bố mẹ
+- 18:00 | choi | Chơi với bố mẹ / Trò chuyện: Kể cho bé nghe về ngày hôm nay của bố mẹ
 - 18:30 | tam | Tắm tối, massage, mặc đồ ngủ
 - 18:45 | bu | Bú mẹ cữ tối, chải răng
 - 19:15 | ngu | Ngủ đêm
@@ -579,20 +579,20 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L4, hút 2 lần ở cơ quan
 
 **Lịch của bé:**
-- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng, chải răng
-- 07:00 | choi | Bò, ngồi, chơi xếp cốc
+- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng, chải răng / Trò chuyện: Chào buổi sáng, giới thiệu người thân: "Đây là bà, đây là bố"
+- 07:00 | choi | Bò, ngồi, chơi xếp cốc / Trò chuyện: Đếm cốc khi xếp: "Một, hai, ba!"
 - 09:15 | ngu | Giấc ngày 1, khoảng 1-1,5 giờ
 - 10:30 | binh | Thay tã, bú bình sữa mẹ
-- 11:00 | an | Bữa ăn dặm trưa
+- 11:00 | an | Bữa ăn dặm trưa / Trò chuyện: Cho bé ngửi món ăn, gọi tên món: "Bí đỏ đây con"
 - 11:30 | vesinh | Lau miệng, rửa tay
-- 11:45 | ngoai | Đi dạo, chơi ngoài trời
+- 11:45 | ngoai | Đi dạo, chơi ngoài trời / Trò chuyện: Chỉ và gọi tên: đèn, xe, cây, ghế
 - 13:30 | ngu | Giấc ngày 2
 - 15:00 | binh | Thay tã, bú bình sữa mẹ
-- 15:30 | choi | Chơi, đọc sách
+- 15:30 | choi | Chơi, đọc sách / Trò chuyện: Chơi ú òa, bắt chước tiếng kêu con vật
 - 17:00 | an | Bữa ăn dặm chiều
 - 17:30 | bu | Mẹ về: bú mẹ, chơi nhẹ
 - 18:30 | tam | Tắm tối, mặc đồ ngủ
-- 18:50 | bu | Bú mẹ cữ tối, chải răng
+- 18:50 | bu | Bú mẹ cữ tối, chải răng / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 - 19:15 | ngu | Ngủ đêm
 
 **Ban đêm:**
@@ -627,20 +627,20 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Nhịp làm trống vú: L4, hút 2 lần ở cơ quan
 
 **Lịch của bé:**
-- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng, chải răng
+- 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng, chải răng / Trò chuyện: Chào buổi sáng, gọi tên người trong nhà, đợi bé nhìn theo
 - 07:30 | an | Bữa sáng nhẹ: cháo, bột hoặc trái cây nghiền
-- 08:00 | choi | Bò, vịn đứng, chơi ú òa
+- 08:00 | choi | Bò, vịn đứng, chơi ú òa / Trò chuyện: Gọi tên đồ vật quen trong nhà, đợi bé chỉ
 - 09:30 | ngu | Giấc ngày 1
 - 11:00 | binh | Thay tã, bú bình sữa mẹ
-- 11:30 | an | Bữa ăn dặm trưa
-- 12:00 | ngoai | Đi dạo, chơi ngoài trời
+- 11:30 | an | Bữa ăn dặm trưa / Trò chuyện: Cả nhà nói chuyện trong bữa ăn, gọi tên từng món
+- 12:00 | ngoai | Đi dạo, chơi ngoài trời / Trò chuyện: Chỉ con chó, con mèo, chim ngoài đời và bắt chước tiếng kêu
 - 14:00 | ngu | Giấc ngày 2
 - 15:30 | binh | Thay tã, bú bình sữa mẹ
-- 16:00 | choi | Chơi, đọc sách
+- 16:00 | choi | Chơi, đọc sách / Trò chuyện: Đọc sách, kể chuyện ngắn, chỉ tranh và đợi bé chỉ theo
 - 17:00 | an | Bữa ăn dặm chiều
 - 17:30 | choi | Chơi nhẹ với bố mẹ
 - 18:30 | tam | Tắm tối, mặc đồ ngủ
-- 18:50 | bu | Bú mẹ cữ tối, chải răng
+- 18:50 | bu | Bú mẹ cữ tối, chải răng / Trò chuyện: Đọc một cuốn sách ngắn, chúc bé ngủ ngon
 - 19:15 | ngu | Ngủ đêm
 
 **Ban đêm:**
@@ -676,19 +676,19 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 
 **Lịch của bé:**
 - 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng, chải răng
-- 07:30 | an | Bữa sáng: cháo, bánh mì mềm, trứng
-- 08:00 | choi | Vịn đi, đẩy xe tập đi, xếp khối
+- 07:30 | an | Bữa sáng: cháo, bánh mì mềm, trứng / Trò chuyện: Cả nhà nói chuyện trong bữa ăn, gọi tên từng món
+- 08:00 | choi | Vịn đi, đẩy xe tập đi, xếp khối / Trò chuyện: Nói theo việc bé làm: "Khối đỏ lên trên rồi!", "Bóng vào hộp rồi!"
 - 09:45 | ngu | Giấc ngày 1
 - 11:00 | an | Bữa trưa, tập tự bốc thức ăn mềm
 - 11:30 | vesinh | Rửa tay, lau miệng
-- 12:00 | ngoai | Đi dạo, chơi ngoài trời
+- 12:00 | ngoai | Đi dạo, chơi ngoài trời / Trò chuyện: Đi chợ, siêu thị: cho bé nhìn, chạm rau củ, trái cây và gọi tên
 - 13:30 | binh | Thay tã, bú bình sữa mẹ
 - 14:00 | ngu | Giấc ngày 2
 - 15:30 | an | Bữa phụ: trái cây, sữa chua
-- 16:00 | choi | Chơi, đọc sách, gọi tên đồ vật
+- 16:00 | choi | Chơi, đọc sách, gọi tên đồ vật / Trò chuyện: Đọc sách, kể chuyện ngắn, chỉ tranh và đợi bé chỉ theo
 - 17:30 | an | Bữa tối
 - 18:15 | tam | Tắm tối, mặc đồ ngủ
-- 18:45 | bu | Bú mẹ cữ tối, chải răng
+- 18:45 | bu | Bú mẹ cữ tối, chải răng / Trò chuyện: Đọc một cuốn sách ngắn, chúc bé ngủ ngon
 - 19:15 | ngu | Ngủ đêm
 
 **Ban đêm:**
@@ -721,19 +721,19 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 
 **Lịch của bé:**
 - 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng, chải răng
-- 07:30 | an | Bữa sáng cùng gia đình, tập tự bốc
-- 08:00 | choi | Chơi xếp khối, bỏ đồ vào hộp
+- 07:30 | an | Bữa sáng cùng gia đình, tập tự bốc / Trò chuyện: Cả nhà nói chuyện trong bữa ăn, gọi tên từng món
+- 08:00 | choi | Chơi xếp khối, bỏ đồ vào hộp / Trò chuyện: Nói theo việc bé làm: "Khối đỏ lên trên rồi!", "Bóng vào hộp rồi!"
 - 10:00 | ngu | Giấc ngày 1
 - 11:15 | an | Bữa trưa
 - 11:45 | vesinh | Rửa tay, lau miệng
-- 12:00 | ngoai | Đi dạo, chơi ngoài trời
+- 12:00 | ngoai | Đi dạo, chơi ngoài trời / Trò chuyện: Chỉ con chó, con mèo, chim ngoài đời và bắt chước tiếng kêu
 - 13:30 | binh | Thay tã, bú bình sữa mẹ
 - 14:30 | ngu | Giấc ngày 2
 - 15:45 | an | Bữa phụ: trái cây, sữa chua
-- 16:15 | choi | Chơi, đọc sách, hát
+- 16:15 | choi | Chơi, đọc sách, hát / Trò chuyện: Đọc sách, kể chuyện ngắn, chỉ tranh và đợi bé chỉ theo
 - 17:30 | an | Bữa tối
 - 18:15 | tam | Tắm tối, mặc đồ ngủ
-- 18:45 | bu | Bú mẹ cữ tối, chải răng
+- 18:45 | bu | Bú mẹ cữ tối, chải răng / Trò chuyện: Đọc một cuốn sách ngắn, chúc bé ngủ ngon
 - 19:15 | ngu | Ngủ đêm
 
 **Ban đêm:**
@@ -766,19 +766,19 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 
 **Lịch của bé:**
 - 06:30 | bu | Thức dậy, thay tã, bú mẹ cữ sáng, chải răng
-- 07:30 | an | Bữa sáng
-- 08:00 | choi | Vịn đi, tập đứng, chơi đẩy xe
+- 07:30 | an | Bữa sáng / Trò chuyện: Cả nhà nói chuyện trong bữa ăn, gọi tên từng món
+- 08:00 | choi | Vịn đi, tập đứng, chơi đẩy xe / Trò chuyện: Gọi tên đồ vật quen trong nhà, đợi bé chỉ
 - 10:15 | ngu | Giấc ngày 1
 - 11:30 | an | Bữa trưa
 - 12:00 | vesinh | Rửa tay, lau miệng
-- 12:15 | ngoai | Đi dạo, chơi ngoài trời
+- 12:15 | ngoai | Đi dạo, chơi ngoài trời / Trò chuyện: Đi chợ, siêu thị: cho bé nhìn, chạm rau củ, trái cây và gọi tên
 - 13:30 | binh | Thay tã, sữa mẹ bằng bình hoặc cốc
 - 14:45 | ngu | Giấc ngày 2
 - 16:00 | an | Bữa phụ
-- 16:30 | choi | Chơi, đọc sách, chỉ tranh gọi tên
+- 16:30 | choi | Chơi, đọc sách, chỉ tranh gọi tên / Trò chuyện: Đọc sách, kể chuyện ngắn, chỉ tranh và đợi bé chỉ theo
 - 17:45 | an | Bữa tối
 - 18:30 | tam | Tắm tối, mặc đồ ngủ
-- 18:50 | bu | Bú mẹ cữ tối, chải răng
+- 18:50 | bu | Bú mẹ cữ tối, chải răng / Trò chuyện: Đọc một cuốn sách ngắn, chúc bé ngủ ngon
 - 19:15 | ngu | Ngủ đêm
 
 **Ban đêm:**
@@ -811,18 +811,18 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 
 **Lịch của bé:**
 - 06:30 | bu | Thức dậy, thay tã, bú mẹ, chải răng
-- 07:30 | an | Bữa sáng cùng gia đình
-- 08:00 | choi | Tập đi, xếp khối, chơi đồ chơi đẩy kéo
+- 07:30 | an | Bữa sáng cùng gia đình / Trò chuyện: Cả nhà nói chuyện trong bữa ăn, gọi tên từng món
+- 08:00 | choi | Tập đi, xếp khối, chơi đồ chơi đẩy kéo / Trò chuyện: Nói theo việc bé làm: "Khối đỏ lên trên rồi!", "Bóng vào hộp rồi!"
 - 10:15 | ngu | Giấc ngày 1
 - 11:30 | an | Bữa trưa
 - 12:00 | vesinh | Rửa tay, lau miệng
-- 12:15 | ngoai | Đi dạo, chơi ngoài trời
+- 12:15 | ngoai | Đi dạo, chơi ngoài trời / Trò chuyện: Đi chợ, siêu thị: cho bé nhìn, chạm rau củ, trái cây và gọi tên
 - 14:45 | ngu | Giấc ngày 2. Nếu bé chỉ ngủ 1 giấc: ngủ trưa 12:30-14:30
 - 16:00 | an | Bữa phụ và sữa bằng cốc
-- 16:30 | choi | Chơi, đọc sách, hát
+- 16:30 | choi | Chơi, đọc sách, hát / Trò chuyện: Đọc sách, kể chuyện ngắn, chỉ tranh và đợi bé chỉ theo
 - 17:45 | an | Bữa tối
 - 18:30 | tam | Tắm tối, mặc đồ ngủ
-- 18:50 | bu | Bú mẹ trước khi ngủ, chải răng
+- 18:50 | bu | Bú mẹ trước khi ngủ, chải răng / Trò chuyện: Đọc một cuốn sách ngắn, chúc bé ngủ ngon
 - 19:30 | ngu | Ngủ đêm
 
 **Ban đêm:**

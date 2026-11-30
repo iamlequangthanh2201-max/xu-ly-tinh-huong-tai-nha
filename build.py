@@ -244,7 +244,7 @@ def parse(md):
 # ---------------------------------------------------------------- lịch trình
 RE_STAGE = re.compile(r"^## (\w+) \| (.+?) \| (.+)$")
 RE_SLOT = re.compile(r"^- (\d{2}:\d{2}) \| (\w+) \| (.+)$")
-RE_WHO = re.compile(r"^(Mẹ|Bố|Bà|Ông bà|Cả nhà): (.+)$")
+RE_WHO = re.compile(r"^(Mẹ|Bố|Bà|Ông bà|Cả nhà|Trò chuyện): (.+)$")
 SLOT_TYPES = {"thuc", "bu", "binh", "dem", "an", "choi", "ngoai", "ngu", "tam", "vesinh", "hut"}
 STAGE_KEYS = ["0a", "0b"] + [str(i) for i in range(1, 13)]
 GLOBAL_SECTIONS = {"Nguyên tắc chung": "principles", "Cữ đêm là gì": "night",

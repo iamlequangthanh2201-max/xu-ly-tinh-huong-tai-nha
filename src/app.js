@@ -576,7 +576,7 @@
     vesinh: { l: "Vệ sinh", i: "🧼", c: "--brown" },
     hut: { l: "Hút sữa", i: "💧", c: "--teal" }
   };
-  var WHO = { "Mẹ": "--pink", "Bố": "--blue", "Bà": "--purple", "Ông bà": "--purple", "Cả nhà": "--green" };
+  var WHO = { "Mẹ": "--pink", "Bố": "--blue", "Bà": "--purple", "Ông bà": "--purple", "Cả nhà": "--green", "Trò chuyện": "--purple" };
   function statIcon(label) {
     var l = label.toLowerCase();
     if (l.indexOf("cách cho ăn") === 0) return "🤱";
@@ -692,7 +692,7 @@
   function slotText(s) {
     if (!s.parts || (s.parts.length === 1 && !s.parts[0].who)) return '<span class="slot-text">' + fmt(s.text) + "</span>";
     return s.parts.map(function (p) {
-      return '<span class="slot-text">' + (p.who ? '<span class="who" style="--c:var(' + (WHO[p.who] || "--blue") + ')">' + esc(p.who) + "</span>" : "") +
+      return '<span class="slot-text">' + (p.who ? '<span class="who" style="--c:var(' + (WHO[p.who] || "--blue") + ')">' + (p.who === "Trò chuyện" ? "💬 " : "") + esc(p.who) + "</span>" : "") +
         fmt(p.text) + "</span>";
     }).join("");
   }
@@ -823,7 +823,7 @@
     if (i < 0) i = items.length - 1;
     var cur = items[i], next = items[(i + 1) % items.length];
     var k1 = KIND[cur.k] || KIND.choi, k2 = KIND[next.k] || KIND.choi;
-    var clean = function (s) { return esc(plain(s).replace(/\s*\((?:xem )?[AKB]\d+\)/g, "")); };
+    var clean = function (s) { return esc(plain(s.split(" / ")[0]).replace(/\s*\((?:xem )?[AKB]\d+\)/g, "")); };
     return '<a class="list" href="#/lich-trinh/' + key + '" style="margin:6px 0 4px;text-decoration:none">' +
       '<span class="row" style="--c:var(' + k1.c + ')"><span class="slot-ico" aria-hidden="true">' + k1.i + "</span>" +
       '<span class="row-main"><span class="row-sub" style="-webkit-line-clamp:1">Bây giờ · ' + esc(stageName(st)) + "</span>" +
