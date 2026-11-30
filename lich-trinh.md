@@ -62,6 +62,41 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Sữa bé bú dở: dùng trong 2 giờ, sau đó bỏ đi.
 - Ghi ngày giờ hút lên từng túi, dùng túi cũ trước. Mỗi túi chỉ trữ 60-120 ml để không phải bỏ phí.
 
+## Trò chuyện với bé
+
+### Vì sao cần
+- 0-1 tuổi là giai đoạn cảm xúc và ngôn ngữ của bé phát triển rất nhanh
+- Bé được trò chuyện, được đáp lại mỗi ngày thường cởi mở, thích khám phá và giao tiếp tốt hơn về sau
+- Ít được trò chuyện, bé dễ thu mình lại
+- Chăm con không chỉ là ăn, ngủ, sạch sẽ: chăm cả cảm xúc và sự kết nối
+- Bé chưa biết nói vẫn đáp lại bằng ánh mắt, nụ cười, đạp chân, tiếng ê a
+
+### 0-3 tháng
+- Kể cho bé nghe việc đang làm: thay tã, mặc đồ, tắm
+- Báo trước mỗi khi làm gì: "Mẹ bế con lên nhé"
+- Kể về những thứ xung quanh: cây, ánh sáng, tiếng động
+- Bắt chước lại tiếng bé phát ra (a, ư), rồi đợi bé đáp
+- Hát ru, đọc sách tranh đơn giản
+- Bé chưa hiểu lời, nhưng cảm nhận được giọng nói và cảm xúc của bố mẹ
+
+### 4-7 tháng
+- Chỉ và gọi tên đồ vật khi ra ngoài: đèn, xe, cây, ghế
+- Khi chơi, gọi tên màu sắc, hình dạng của đồ chơi
+- Xem sách tranh cùng bé, hỏi rồi trả lời đơn giản
+- Bắt chước tiếng kêu của con vật
+- Giới thiệu người thân: "Đây là bà, đây là bố"
+- Cho bé ngửi mùi trái cây, món ăn
+- Lúc này bé bắt đầu nối được âm thanh, hình ảnh và cảm xúc
+
+### 8-12 tháng
+- Gọi tên đồ vật quen thuộc trong nhà, đợi bé chỉ
+- Đưa bé đi chợ, siêu thị: nhìn và chạm rau củ, trái cây
+- Cho bé xem con vật ngoài đời hoặc trong sách tranh
+- Chơi xếp hình, đồ chơi tương tác cùng bé
+- Đọc sách, kể chuyện ngắn mỗi ngày
+- Hạn chế màn hình: tránh cho bé xem màn hình trước 18 tháng, trừ gọi video với người thân
+- Đây là giai đoạn bé học rất nhanh, như "hút" mọi thứ xung quanh
+
 ## Ăn dặm
 
 ### Khi nào bắt đầu

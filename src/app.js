@@ -798,7 +798,12 @@
       // từ 5 tháng, khối ăn dặm lên ngay dưới lịch; trước đó để cuối trang
       var solids = groupCard("Ăn dặm: khi nào, mấy bữa, ăn bao nhiêu", "🥣", "--green", SCHED.solids, false);
       var soon = st.i >= STAGE["5"].i;
-      body = timeline(st.baby) + '<div class="plan-gap"></div>' + (soon ? solids : "") +
+      // trò chuyện: phần "Vì sao" (nhóm đầu) cộng nhóm theo tuổi của giai đoạn đang xem
+      var talk = SCHED.talk || [];
+      var ageTitle = st.i >= STAGE["8"].i ? "8-12" : st.i >= STAGE["4"].i ? "4-7" : "0-3";
+      var talkGroups = talk.slice(0, 1).concat(talk.filter(function (g) { return g.title.indexOf(ageTitle) === 0; }));
+      var talkCard = groupCard("Trò chuyện và kết nối với bé", "💬", "--purple", talkGroups, false);
+      body = timeline(st.baby) + '<div class="plan-gap"></div>' + talkCard + (soon ? solids : "") +
         listCard("Lưu ý giai đoạn này", "💡", "--yellow", st.notes, false, true) +
         listCard("Nguyên tắc chung", "🧭", "--indigo", SCHED.principles, false, true) + (soon ? "" : solids);
     }
