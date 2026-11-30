@@ -211,7 +211,8 @@ def parse(md):
             continue
         m = re.match(r"^!\[(.*?)\]\((.+?)\)$", line)
         if m:
-            cur.setdefault("images", []).append(dict(alt=m.group(1), src=m.group(2)))
+            # ảnh nằm trong mục nào thì hiện ở mục đó; trước mọi mục thì hiện đầu trang
+            (sec if sec is not None else cur).setdefault("images", []).append(dict(alt=m.group(1), src=m.group(2)))
             continue
 
         m = RE_OL.match(line) or RE_UL.match(line)

@@ -134,6 +134,12 @@
     return d.getHours() + ":" + String(d.getMinutes()).padStart(2, "0");
   }
 
+  function figHtml(images) {
+    return (images || []).map(function (im) {
+      return '<figure class="skill-fig"><img src="' + esc(im.src) + '" alt="' + esc(im.alt) + '" loading="lazy"></figure>';
+    }).join("");
+  }
+
   function renderSteps(ownerId, sec, si, check) {
     var total = sec.items.length;
     var n = 0;
@@ -157,6 +163,7 @@
     return '<section class="block k-steps" data-sec="' + si + '">' +
       '<div class="block-head"><h2>' + esc(label) + "</h2>" +
       '<span class="progress' + (n === total ? " done" : "") + '" data-progress="' + si + '">' + n + "/" + total + "</span></div>" +
+      (sec.images ? '<div class="sec-fig">' + figHtml(sec.images) + "</div>" : "") +
       '<ol class="steps">' + lis + "</ol></section>";
   }
 
@@ -164,7 +171,7 @@
     var kind = sec.kind;
     var open = kind !== "prevent" || opts.openAll;
     var label = sec.label || "Ghi chú";
-    var body = "";
+    var body = sec.images ? '<div class="sec-fig">' + figHtml(sec.images) + "</div>" : "";
     if (sec.text) body += '<p class="ptext">' + fmt(sec.text) + "</p>";
     if (sec.items.length) {
       body += '<ul class="blist">' + sec.items.map(function (it) {
@@ -197,10 +204,7 @@
         html += renderOther(sec, { call: hasRed || /cấp cứu/i.test(sec.label || ""), openAll: opts.openAll });
       }
     });
-    var figs = (item.images || []).map(function (im) {
-      return '<figure class="skill-fig"><img src="' + esc(im.src) + '" alt="' + esc(im.alt) + '" loading="lazy"></figure>';
-    }).join("");
-    html = figs + html;
+    html = figHtml(item.images) + html;
     (item.notes || []).forEach(function (n) {
       html += '<div class="note">' + ICON.info.replace("<svg ", '<svg width="20" height="20" style="flex:none;margin-top:2px" ') +
         "<div>" + fmt(n) + "</div></div>";

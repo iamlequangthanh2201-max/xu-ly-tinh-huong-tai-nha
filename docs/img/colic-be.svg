@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 376" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" role="img" aria-label="4 tư thế bế giảm colic">
+<defs><marker id="m0" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 1 L11 6 L0 11 z" fill="#5B6573"/></marker></defs>
+<rect width="360" height="376" rx="20" fill="#fff"/>
+<text x="18" y="30" text-anchor="start" font-size="16" font-weight="700" fill="#1D2530">4 tư thế bế giảm colic</text>
+<line x1="180.0" y1="48" x2="180.0" y2="362" stroke="#E6E9EE"/>
+<line x1="18" y1="204" x2="342" y2="204" stroke="#E6E9EE"/>
+<g transform="translate(0.0 46)"><path d="M48 116 v-46 q0 -24 30 -24 q30 0 30 24 v46 z" fill="#C9D8EE" stroke="#9FB4D6" stroke-width="2"/><circle cx="78" cy="24" r="14" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/><rect x="92" y="42" width="22" height="52" rx="11" fill="#FBE3EC" stroke="#EC6A9C" stroke-width="2"/><circle cx="103" cy="34" r="12" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/><path d="M122 60 q7 5 0 10 M128 56 q10 9 0 18" fill="none" stroke="#5B6573" stroke-width="2" stroke-linecap="round"/></g>
+<text x="90.0" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#1D2530">Bế vác vai</text>
+<text x="90.0" y="198" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5B6573">Đầu bé tựa vai, vỗ nhẹ lưng</text>
+<g transform="translate(180.0 46)"><path d="M28 92 h120" stroke="#D9A88A" stroke-width="11" stroke-linecap="round"/><rect x="44" y="66" width="80" height="22" rx="11" fill="#FBE3EC" stroke="#EC6A9C" stroke-width="2"/><circle cx="134" cy="74" r="12" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/><path d="M58 64 q18 -14 36 0" fill="none" stroke="#D9A88A" stroke-width="8" stroke-linecap="round"/></g>
+<text x="270.0" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#1D2530">Bế úp bụng</text>
+<text x="270.0" y="198" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5B6573">Bé nằm sấp dọc cẳng tay</text>
+<g transform="translate(0.0 208)"><path d="M60 116 v-46 q0 -24 30 -24 q30 0 30 24 v46 z" fill="#C9D8EE" stroke="#9FB4D6" stroke-width="2"/><circle cx="90" cy="24" r="14" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/><rect x="52" y="64" width="78" height="24" rx="12" fill="#FBE3EC" stroke="#EC6A9C" stroke-width="2" transform="rotate(-6 91 76)"/><circle cx="48" cy="80" r="12" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/><path d="M40 108 q50 18 100 0" fill="none" stroke="#5B6573" stroke-width="2" stroke-dasharray="4 4"/></g>
+<text x="90.0" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#1D2530">Ôm ngang, đung đưa</text>
+<text x="90.0" y="360" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5B6573">Áp sát người, đung đưa đều</text>
+<g transform="translate(180.0 208)"><rect x="50" y="52" width="96" height="40" rx="20" fill="#E9F3FF" stroke="#3A7BD5" stroke-width="2"/><path d="M76 54 l22 36 M98 54 l22 36 M120 56 l16 26" stroke="#3A7BD5" stroke-width="2" opacity=".55"/><circle cx="50" cy="72" r="15" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/></g>
+<text x="270.0" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#1D2530">Quấn khăn</text>
+<text x="270.0" y="360" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5B6573">Quấn gọn, bớt giật mình</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" role="img" aria-label="Massage bụng: xoa vòng tròn, vuốt chữ I, L, U">
+<defs><marker id="m0" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 1 L11 6 L0 11 z" fill="#E08A1E"/></marker><marker id="m1" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 1 L11 6 L0 11 z" fill="#EC6A9C"/></marker><marker id="m2" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 1 L11 6 L0 11 z" fill="#3A7BD5"/></marker><marker id="m3" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 1 L11 6 L0 11 z" fill="#2E9E5B"/></marker></defs>
+<rect width="360" height="250" rx="20" fill="#fff"/>
+<text x="18" y="30" text-anchor="start" font-size="16" font-weight="700" fill="#1D2530">Massage bụng giảm colic</text>
+<ellipse cx="48" cy="112" rx="34" ry="44" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/>
+<circle cx="48" cy="116" r="2.5" fill="#B9826A"/>
+<path d="M32 120 A17 17 0 1 1 50 133" fill="none" stroke="#E08A1E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="48" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#E08A1E">1. Xoa tròn</text>
+<ellipse cx="136" cy="112" rx="34" ry="44" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/>
+<circle cx="136" cy="116" r="2.5" fill="#B9826A"/>
+<path d="M152 90 L152 138" fill="none" stroke="#EC6A9C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<text x="136" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#EC6A9C">2. Chữ I</text>
+<ellipse cx="224" cy="112" rx="34" ry="44" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/>
+<circle cx="224" cy="116" r="2.5" fill="#B9826A"/>
+<path d="M208 90 L240 90 L240 138" fill="none" stroke="#3A7BD5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m2)"/>
+<text x="224" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#3A7BD5">3. Chữ L</text>
+<ellipse cx="312" cy="112" rx="34" ry="44" fill="#F6D7C3" stroke="#D9A88A" stroke-width="2"/>
+<circle cx="312" cy="116" r="2.5" fill="#B9826A"/>
+<path d="M296 138 L296 90 L328 90 L328 138" fill="none" stroke="#2E9E5B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m3)"/>
+<text x="312" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#2E9E5B">4. Chữ U</text>
+<text x="48" y="64" text-anchor="middle" font-size="11" font-weight="400" fill="#5B6573">bụng bé</text>
+<line x1="18" y1="196" x2="342" y2="196" stroke="#E6E9EE"/>
+<text x="180.0" y="216" text-anchor="middle" font-size="12.5" font-weight="400" fill="#5B6573">Bé nằm ngửa, bố mẹ ngồi đối diện bé.</text>
+<text x="180.0" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D2530">Bên trái của bé nằm phía tay phải bố mẹ.</text>
+</svg>

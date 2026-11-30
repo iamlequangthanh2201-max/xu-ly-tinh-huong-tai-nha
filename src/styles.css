@@ -506,3 +506,5 @@ details[open]>summary .tw{transform:rotate(90deg)}
 .plan-card>summary+.plan-sub{border-top:0;padding-top:0}
 .skill-fig{margin:0 0 14px;border-radius:var(--r-l);overflow:hidden;box-shadow:var(--shadow);background:#fff}
 .skill-fig img{display:block;width:100%;height:auto}
+.sec-fig{padding:4px 12px 8px}
+.sec-fig .skill-fig{margin:0;box-shadow:none;border:.5px solid var(--sep)}

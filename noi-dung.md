@@ -656,32 +656,82 @@ Mỗi tình huống gồm 4 phần:
 
 ### A6. Khóc nhiều, khóc dạ đề 🟢
 
-**Đây là gì:** Khóc dạ đề là khi một em bé khỏe mạnh khóc rất lâu, rất khó dỗ, thường vào chiều tối, dù đã được ăn no và thay tã. Mốc hay dùng: khóc trên 3 giờ/ngày, trên 3 ngày/tuần. Thường bắt đầu từ tuần 2-3, nặng nhất khoảng tuần 6, tự hết khi bé 3-4 tháng. Nguyên nhân chưa rõ, không phải do bố mẹ chăm sai.
+**Đây là gì:** Khóc dạ đề (colic) là khi bé khỏe mạnh khóc rất lâu, rất khó dỗ, thường vào chiều tối, dù đã no và sạch sẽ. Hay gặp trong 3 tháng đầu: bắt đầu từ tuần 2-3, nặng nhất khoảng tuần 6, tự hết khi bé 3-4 tháng. Không phải do bố mẹ chăm sai.
+
+**Dấu hiệu nhận biết:**
+- Khóc to, dai dẳng: trên 3 giờ/ngày, trên 3 ngày/tuần
+- Hay khóc vào chiều tối
+- Co chân lên bụng, mặt đỏ, nắm chặt tay, rất khó dỗ
+- Ngoài cơn khóc, bé vẫn bú tốt, tăng cân và phát triển bình thường
+
+**Vì sao bé bị:**
+- Chưa rõ một nguyên nhân duy nhất
+- Ruột còn non, dễ co thắt, đầy hơi
+- Bé nuốt nhiều hơi khi bú sai tư thế hoặc bú bình
+- Hệ thần kinh chưa hoàn thiện, dễ "quá tải" vì ánh sáng, tiếng ồn
+- Một số ít bé nhạy cảm với đạm sữa bò (qua sữa công thức hoặc qua sữa mẹ)
+- Chỉ kiêng đồ ăn của mẹ (cay, cà phê, sữa bò) hoặc đổi sữa khi bác sĩ khuyên
 
 **Làm ngay:**
-1. Kiểm tra lần lượt các nhu cầu cơ bản:
-   - Đói? (bé mút tay, quay đầu tìm vú)
-   - Tã ướt, bẩn?
-   - Nóng hoặc lạnh? (sờ gáy bé: nóng ẩm là nóng, mát lạnh là lạnh)
-   - Cần ợ hơi?
-   - Quần áo chật, mác áo cọ vào da?
-   - **Có sợi tóc quấn chặt ngón tay, ngón chân hoặc dương vật không?** (rất dễ bị bỏ sót)
-2. Đo nhiệt độ (K3) nếu bé khóc khác thường.
-3. Nếu mọi thứ ổn, áp dụng lần lượt cách "5S" (K14):
-   1. **Quấn:** quấn bé (K7).
-   2. **Bế nghiêng:** bế bé nằm nghiêng hoặc nằm sấp dọc cẳng tay (chỉ khi bế; đặt xuống ngủ phải nằm ngửa).
-   3. **Tiếng "suỵt":** phát tiếng "suỵt" đều đều gần tai bé, hoặc bật tiếng ồn trắng (tiếng máy sấy, tiếng mưa) ở âm lượng vừa.
-   4. **Đung đưa:** đung đưa nhẹ nhàng, nhịp nhỏ và đều.
-   5. **Cho mút:** cho bú hoặc ngậm ti giả.
-4. Giảm kích thích: phòng tối, yên tĩnh, ít người bế chuyền tay.
-5. Thử đổi không gian: đẩy xe đi dạo, bế ra ban công.
-6. **Nếu bố mẹ quá căng thẳng:** đặt bé nằm ngửa trong cũi an toàn, ra khỏi phòng 5-10 phút để hít thở, hoặc nhờ người khác bế thay. Để bé khóc một lúc còn an toàn hơn nhiều so với bế bé trong lúc mất bình tĩnh.
+1. Kiểm tra nhu cầu cơ bản:
+   - Đói, tã bẩn, nóng hoặc lạnh (sờ gáy bé)
+   - Quần áo chật, mác áo cọ vào da
+   - **Sợi tóc quấn chặt ngón tay, ngón chân hoặc dương vật** (rất dễ bỏ sót)
+2. Bé khóc khác thường: đo nhiệt độ (K3).
+3. Vỗ ợ hơi (K1).
+4. Giảm kích thích: phòng tối, yên, ít người bế chuyền tay.
+5. Bế theo một trong 4 tư thế giảm colic (xem hình bên dưới).
+6. Dỗ bằng cách 5S: quấn, bế nghiêng, suỵt, đung đưa, cho mút (K14).
+7. Vẫn chưa nín: đổi không gian, bế ra ban công, đẩy xe đi dạo.
+8. Bố mẹ quá căng thẳng:
+   - Đặt bé nằm ngửa trong cũi an toàn
+   - Ra ngoài 5-10 phút hít thở, hoặc nhờ người khác bế thay
+   - Để bé khóc một lúc an toàn hơn bế bé lúc mất bình tĩnh
 
-**Không nên:** **TUYỆT ĐỐI KHÔNG LẮC BÉ.** Không cho bé uống nước, thảo dược, thuốc an thần tự mua.
+**4 tư thế bế giảm colic:**
+![4 tư thế bế giảm colic](img/colic-be.svg)
+- **Bế vác vai:** đầu bé tựa vai bố mẹ, một tay đỡ mông, một tay vỗ nhẹ lưng. Giúp bé ợ hơi nhanh
+- **Bế úp bụng:** bé nằm sấp dọc cẳng tay, đầu hướng ra phía bàn tay, tay kia đỡ lưng. Áp lực nhẹ lên bụng giúp đỡ đau, đẩy hơi
+- **Ôm ngang, đung đưa:** bế bé nằm ngang áp sát người, đung đưa nhẹ, đều
+- **Quấn khăn:** quấn gọn tay chân (K7), bé bớt giật mình, bớt khóc
+- Bế úp bụng chỉ dùng khi đang bế. Đặt xuống ngủ luôn cho bé nằm ngửa
+
+**Massage bụng giảm colic:**
+![Massage bụng: xoa tròn, vuốt chữ I, L, U](img/colic-massage.svg)
+1. Chọn lúc phù hợp:
+   - Sau bú 30-60 phút
+   - Bé tỉnh táo, không quá đói, không quá no
+   - Rốn đã lành hẳn
+2. Xoa hai tay vào nhau cho ấm.
+3. Xoa tròn quanh rốn theo chiều kim đồng hồ:
+   - Dùng 2-3 ngón tay, xoa nhẹ
+   - Làm 1-2 phút
+4. Vuốt chữ I: vuốt từ trên xuống ở bên trái bụng của bé.
+5. Vuốt chữ L: vuốt ngang từ bên phải sang bên trái bụng bé, rồi vuốt xuống.
+6. Vuốt chữ U: vuốt từ dưới lên ở bên phải bụng bé, ngang sang trái, rồi vuốt xuống.
+7. Co duỗi chân:
+   - Đẩy nhẹ hai đầu gối lên sát bụng, giữ 5 giây rồi thả
+   - Lặp lại 5-10 lần, hoặc đạp xe chân
+8. Bé khóc dữ hơn thì dừng lại.
+
+**Phòng ngừa:**
+- Cho bú đúng khớp ngậm để bé ít nuốt hơi (K16)
+- Bú bình: giữ sữa luôn đầy núm, dùng núm chảy chậm, cho bú theo nhịp
+- Vỗ ợ hơi giữa và sau mỗi cữ bú
+- Massage bụng mỗi ngày lúc bé tỉnh táo (K15)
+- Chiều tối giữ nhà dịu sáng, yên tĩnh
+
+**Không nên:**
+- **Lắc bé, dù chỉ nhẹ**
+- Massage ngay sau khi bé vừa bú xong, hoặc ấn mạnh vào bụng bé
+- Cho bé dưới 6 tháng uống nước, thảo dược, thuốc tự mua
+- Tự ý cắt sữa, đổi sữa liên tục, hoặc mẹ kiêng khem quá mức khi chưa hỏi bác sĩ
 
 **Đi khám khi:**
-- Bé khóc thét khác hẳn mọi khi
-- Khóc kèm sốt, nôn, bỏ bú hoặc li bì
+- Sốt, nôn nhiều, tiêu chảy hoặc táo bón nặng
+- Bú kém, sụt cân
+- Khóc khác thường: khóc thét, khóc yếu, rên rỉ, hoặc kéo dài bất thường
+- Li bì, khó đánh thức
 - Bố mẹ cảm thấy không thể chịu đựng thêm
 
 ---
