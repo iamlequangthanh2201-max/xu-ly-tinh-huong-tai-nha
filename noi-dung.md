@@ -536,6 +536,75 @@ Mỗi tình huống gồm 4 phần:
 - Pha sẵn để dành cho cữ sau
 - Dùng muỗng của loại sữa khác
 
+### K18. Vận động và chơi cùng bé
+![4 động tác vận động cho bé từ 2 tháng](img/van-dong.svg)
+1. **2-3 tháng.** Dõi theo đồ vật:
+   - Cầm đồ chơi màu tương phản cách mặt bé 20-30 cm
+   - Di chuyển chậm từ bên này sang bên kia
+   - Giúp mắt dõi theo, cổ quay
+2. **2-3 tháng.** Gió nhẹ lên mặt:
+   - Phẩy nhẹ khăn xô mỏng cách mặt bé 20-30 cm, hoặc thổi nhẹ vào má
+   - Không phủ khăn lên mặt, không thổi vào mũi, miệng
+3. **2-3 tháng.** Nắm vòng:
+   - Đặt vòng tròn hoặc ngón tay bố mẹ vào lòng bàn tay để bé tự nắm
+   - Kéo thật nhẹ cho bé cảm nhận lực
+   - Không kéo nhấc bé lên khỏi nệm khi cổ chưa cứng (dưới khoảng 4 tháng)
+4. **2-4 tháng.** Chạm các chất liệu:
+   - Cho bé sờ khăn lông, vải lụa, vải thô, bóng gai mềm
+   - Gọi tên cảm giác: "mềm", "nhám", "mát"
+5. **2-4 tháng.** Đạp chân ra tiếng:
+   - Buộc lục lạc mềm ở cổ chân, hoặc đặt đồ chơi kêu dưới chân
+   - Bé đạp ra tiếng sẽ hiểu "mình làm thì có tiếng"
+6. **2-4 tháng.** Hỗ trợ bé lăn người:
+   - Bé nằm ngửa, bắt chéo một chân bé qua chân kia
+   - Đỡ hông cho bé nghiêng sang một bên rồi về lại, làm cả hai bên
+   - Làm chậm, để bé tự quay đầu theo, không xoay vặn cổ
+7. **2-4 tháng.** Lắc gối trái, phải:
+   - Gập hai gối bé lại sát nhau
+   - Nghiêng nhẹ hai chân sang trái rồi sang phải, vai bé nằm yên
+8. **4-6 tháng.** Thổi bong bóng xà phòng:
+   - Thổi bong bóng cho bé nhìn theo, với tay
+   - Không để bong bóng, nước xà phòng chạm vào mắt, miệng bé
+9. **5-7 tháng.** Đặt đồ chơi xa tầm tay:
+   - Khi bé nằm sấp, đặt đồ chơi cách tay bé một chút
+   - Khuyến khích bé trườn tới, chuẩn bị bò
+10. **7-9 tháng.** Giấu đồ vật dưới khăn:
+   - Cho bé xem đồ chơi, rồi phủ khăn lên
+   - Đợi bé tự kéo khăn tìm. Khác ú òa giấu mặt
+   - Giúp bé hiểu đồ vật vẫn còn khi không nhìn thấy
+11. **7-9 tháng.** Gõ nồi, xoong:
+   - Đưa bé nồi nhỏ, hộp nhựa và thìa gỗ để gõ
+   - Gõ theo nhịp bài hát
+12. **10-12 tháng.** Lăn bóng qua lại:
+   - Ngồi đối diện bé, lăn bóng mềm sang cho bé rồi đợi bé lăn lại
+   - Tập lượt chơi qua lại
+13. **10-12 tháng.** Làm theo lời nhờ đơn giản:
+   - "Đưa mẹ quả bóng", "Con chó đâu?"
+   - Bé làm được thì khen, chưa làm được thì làm mẫu
+14. **10-12 tháng.** Chơi nước trong chậu nông:
+   - Cho bé đổ, rót nước bằng cốc, thìa
+   - Luôn có người lớn ngồi cạnh, đổ nước đi ngay khi chơi xong
+
+**Lưu ý:**
+- Chơi lúc bé tỉnh táo, cách cữ bú khoảng 30 phút
+- Mỗi hoạt động vài phút, bé quấy hoặc quay đi thì dừng
+- Vừa chơi vừa nói chuyện, gọi tên việc đang làm
+- Mốc tuổi chỉ để tham khảo, mỗi bé phát triển một nhịp khác nhau
+
+**Không nên:**
+- Kéo tay nhấc bé lên khi cổ chưa cứng
+- Phủ khăn lên mặt bé, hoặc để bé một mình với khăn, bong bóng, nước
+- Cho bé chơi đồ chơi nhỏ, hạt, nút áo dễ nuốt (xem K6)
+- Ép bé chơi khi bé mệt, buồn ngủ
+
+**Đi khám khi:**
+- 2 tháng chưa nhìn mặt bố mẹ, chưa cười đáp
+- 4 tháng chưa giữ đầu vững khi bế dựng
+- 6 tháng chưa với lấy đồ chơi, chưa lẫy
+- 9 tháng chưa ngồi vững, không quay đầu khi được gọi tên
+- 12 tháng chưa đứng vịn, chưa vẫy tay "bye bye"
+- Bé mất đi kỹ năng đã từng làm được
+
 ---
 
 ## PHẦN A: BÉ

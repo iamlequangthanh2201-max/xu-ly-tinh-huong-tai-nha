@@ -580,7 +580,7 @@
     vesinh: { l: "Vệ sinh", i: "🧼", c: "--brown" },
     hut: { l: "Hút sữa", i: "💧", c: "--teal" }
   };
-  var WHO = { "Mẹ": "--pink", "Bố": "--blue", "Bà": "--purple", "Ông bà": "--purple", "Cả nhà": "--green", "Trò chuyện": "--purple" };
+  var WHO = { "Mẹ": "--pink", "Bố": "--blue", "Bà": "--purple", "Ông bà": "--purple", "Cả nhà": "--green", "Trò chuyện": "--purple", "Vận động": "--green" };
   function statIcon(label) {
     var l = label.toLowerCase();
     if (l.indexOf("cách cho ăn") === 0) return "🤱";
@@ -696,7 +696,7 @@
   function slotText(s) {
     if (!s.parts || (s.parts.length === 1 && !s.parts[0].who)) return '<span class="slot-text">' + fmt(s.text) + "</span>";
     return s.parts.map(function (p) {
-      return '<span class="slot-text">' + (p.who ? '<span class="who" style="--c:var(' + (WHO[p.who] || "--blue") + ')">' + (p.who === "Trò chuyện" ? "💬 " : "") + esc(p.who) + "</span>" : "") +
+      return '<span class="slot-text">' + (p.who ? '<span class="who" style="--c:var(' + (WHO[p.who] || "--blue") + ')">' + ({ "Trò chuyện": "💬 ", "Vận động": "🤸 " }[p.who] || "") + esc(p.who) + "</span>" : "") +
         fmt(p.text) + "</span>";
     }).join("");
   }
