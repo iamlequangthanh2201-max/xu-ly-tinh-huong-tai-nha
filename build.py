@@ -327,6 +327,32 @@ def parse_schedule(md):
     assert keys == STAGE_KEYS, "Lịch phải đủ các giai đoạn %s, đang có %s" % (STAGE_KEYS, keys)
     return out
 
+def write_widget_data(schedule):
+    """docs/schedule.json: lịch ngày và đêm gộp theo thứ tự, chữ đã gọn, cho widget điện thoại."""
+    def mins(t):
+        h, m = t.split(":")
+        return int(h) * 60 + int(m)
+
+    def clean(text):
+        text = text.split(" / ")[0].replace("**", "")
+        return re.sub(r"\s*\((?:xem )?[AKB]\d+\)", "", text).strip()
+
+    stages = []
+    for st in schedule["stages"]:
+        name = ("Tuần " + st["big"] if st["small"] == "tuần" else
+                "1 tuổi" if st["key"] == "12" else "Tháng " + st["big"])
+        first = mins(st["baby"][0]["t"])
+        items = []
+        for slot in st["baby"] + st["night"]:
+            m = mins(slot["t"])
+            items.append(dict(t=slot["t"], k=slot["k"], text=clean(slot["text"]),
+                              s=m + 1440 if m < first else m))
+        items.sort(key=lambda x: x["s"])
+        assert items and all(i["text"] for i in items), st["key"]
+        stages.append(dict(key=st["key"], name=name, items=items))
+    (OUT / "schedule.json").write_text(json.dumps(dict(stages=stages), ensure_ascii=False), encoding="utf-8")
+
+
 def build():
     md = (HERE / "noi-dung.md").read_text(encoding="utf-8")
     skills, situations, emergency, glossary = parse(md)
@@ -349,7 +375,9 @@ def build():
     in_groups = [i for g in SKILL_GROUPS for i in g["items"]]
     assert sorted(in_groups) == sorted(kids), "Kỹ năng chưa xếp nhóm hoặc xếp trùng: %s" % sorted(set(kids) ^ set(in_groups))
 
+    OUT.mkdir(exist_ok=True)
     schedule = parse_schedule((HERE / "lich-trinh.md").read_text(encoding="utf-8"))
+    write_widget_data(schedule)
     data = dict(skills=skills, situations=situations, emergency=emergency,
                 glossary=glossary, categories=CATEGORIES, schedule=schedule,
                 skillGroups=SKILL_GROUPS)
@@ -381,6 +409,7 @@ def build():
     # ảnh minh họa dùng trong nội dung: src/img -> docs/img
     import shutil
     shutil.copytree(HERE / "src" / "img", OUT / "img", dirs_exist_ok=True)
+    shutil.copytree(HERE / "src" / "widget", OUT / "widget", dirs_exist_ok=True)
 
     manifest = dict(
         name=TITLE, short_name=SHORT, lang="vi",
