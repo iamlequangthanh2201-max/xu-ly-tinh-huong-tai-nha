@@ -38,7 +38,7 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Sữa đã hâm: dùng trong 1-2 giờ, không hâm lại lần thứ hai.
 - Bú bình theo nhịp: bế bé ngồi hơi thẳng, giữ bình nằm ngang, cho bé nghỉ mỗi 20-30 giây bằng cách hạ bình. Bé bú chậm như bú mẹ, đỡ bị quen bình mà chê vú.
 - Dùng núm vú chảy chậm (size nhỏ nhất) cho đến khi bé lớn hơn.
-- Rửa và tiệt trùng bình, núm, dụng cụ hút sau mỗi lần dùng (K13).
+- Rửa và tiệt trùng bình, núm, dụng cụ hút sau mỗi lần dùng.
 - Người khác (bố, bà) nên là người cho bú bình. Bé thường không chịu bú bình khi ngửi thấy mùi mẹ ở gần.
 
 ## Lịch hút L2, L3, L4
@@ -143,7 +143,7 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - Cách bắt đầu: hỏi bác sĩ nhi để chọn loại sữa công thức cho trẻ 0-12 tháng. Thêm từ 1 bình mỗi ngày, theo dõi bé đi ngoài, da, bụng vài ngày rồi mới tăng dần.
 - Pha đúng tỉ lệ ghi trên hộp, không pha đặc hơn hay loãng hơn. Nước pha phải đun sôi rồi để nguội còn khoảng 70°C, pha xong làm nguội nhanh trước khi cho bú. Sữa đã pha dùng trong 2 giờ.
 - Không dùng sữa bò tươi, sữa hộp người lớn, sữa đặc cho bé dưới 12 tháng.
-- Nếu dùng Glico Icreo số 0: xem cách pha và lượng sữa theo tuổi (K17).
+- Nếu dùng Glico Icreo số 0: pha theo hướng dẫn trên hộp và của bác sĩ.
 - Dùng sữa công thức không phải thất bại của mẹ. Bé được ăn no và mẹ đủ sức khỏe mới là điều quan trọng.
 
 ---
@@ -164,7 +164,7 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - 06:45 | choi | Da kề da trên ngực bố hoặc mẹ 15-20 phút, nói chuyện với bé / Trò chuyện: Nhìn mắt bé, nói chậm, bắt chước tiếng "a, ư" rồi đợi bé đáp
 - 07:00 | ngu | Ngủ
 - 08:30 | bu | Thay tã, bú mẹ
-- 09:15 | vesinh | Lau mắt, mũi, rửa mặt, vệ sinh rốn (K8)
+- 09:15 | vesinh | Lau mắt, mũi, rửa mặt, vệ sinh rốn
 - 09:30 | tam | Tắm lau người 5-10 phút lúc trời ấm, phòng kín gió. Tắm lau đến khi rụng rốn (K11) / Trò chuyện: Báo trước từng việc: "Mẹ cởi áo cho con nhé", "Nước ấm đây"
 - 10:00 | ngu | Ngủ
 - 11:30 | bu | Thay tã, bú mẹ. Nếu bé ngủ quá 3 giờ ban ngày thì đánh thức bé dậy bú

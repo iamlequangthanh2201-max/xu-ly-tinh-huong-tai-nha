@@ -61,22 +61,6 @@ Mỗi tình huống gồm 4 phần:
 - Từ 38°C trở lên là sốt
 - Đợi 15-20 phút sau khi tắm, bú, ủ ấm mới đo
 
-### K4. Đếm nhịp thở
-1. Đếm khi bé nằm yên hoặc đang ngủ.
-2. Kéo áo lên, nhìn bụng và ngực.
-3. Đếm số lần bụng phồng lên trong đủ 60 giây.
-   - Không đếm 15 giây rồi nhân 4
-   - Trẻ sơ sinh thở không đều
-4. So với mức bình thường:
-   - Dưới 2 tháng: dưới 60 lần/phút
-   - 2-12 tháng: dưới 50 lần/phút
-
-**Đi cấp cứu khi:**
-- Thở nhanh hơn mức trên
-- Lõm ngực khi hít vào
-- Cánh mũi phập phồng
-- Môi tím
-
 ### K5. Kiểm tra dấu hiệu mất nước
 1. Đếm tã ướt trong 24 giờ.
    - Từ ngày thứ 5: ít nhất 6 tã/ngày
@@ -132,42 +116,6 @@ Mỗi tình huống gồm 4 phần:
 **Lưu ý:**
 - Chỉ quấn bé chưa biết lẫy
 - Ngừng quấn khi bé có dấu hiệu lẫy (khoảng 2-4 tháng)
-
-### K8. Vệ sinh rốn
-1. Rửa tay bằng xà phòng.
-2. Chuẩn bị:
-   - Gạc sạch
-   - Nước muối sinh lý 0,9%
-   - Tã sạch
-3. Đặt bé ở chỗ ấm, kín gió.
-   - Gập mép tã xuống dưới rốn
-4. Nhìn chân rốn: có đỏ, mủ, mùi hôi, chảy máu không.
-5. Rốn khô sạch: không cần lau.
-6. Rốn bẩn hoặc rỉ dịch: lau bằng gạc nước muối.
-   - Nâng nhẹ cuống rốn
-   - Lau từ chân rốn vòng ra ngoài
-   - Mỗi vòng một miếng gạc mới
-7. Thấm khô bằng gạc vô trùng khô (hoặc bông sạch, khăn xô sạch đã giặt phơi khô):
-   - Chấm nhẹ, không chà xát
-   - Thấm cả chân rốn và vùng da quanh rốn
-   - Mỗi lần thấm dùng miếng gạc mới
-   - Để rốn hở ngoài không khí vài phút cho khô hẳn
-8. Không băng kín, không đắp gì lên rốn.
-
-**Lưu ý:**
-- Làm sau mỗi lần tắm và khi rốn bẩn
-- Làm đến khi rốn rụng (1-3 tuần) và khô hẳn
-
-**Không nên:**
-- Giật cuống rốn, kể cả khi sắp rụng
-- Đắp nghệ, lá, thuốc lào
-- Bôi cồn, thuốc đỏ khi bác sĩ không dặn
-
-**Đi khám khi:**
-- Da quanh rốn đỏ lan rộng
-- Có mủ, mùi hôi
-- Chảy máu không cầm
-- Bé sốt (xem A15)
 
 ### K9. Tập cho bé tự ngủ
 1. Canh thời gian thức theo tháng tuổi.
@@ -280,12 +228,12 @@ Mỗi tình huống gồm 4 phần:
    - Chưa rụng rốn: tắm lau bằng khăn ướt, không ngâm nước
    - Đã rụng rốn: thả bé vào chậu từ chân lên, nước ngang ngực
    - Một tay luôn đỡ đầu và vai bé
-   - Rửa nếp cổ, nách, bẹn, rửa vùng kín sau cùng (K12)
+   - Rửa nếp cổ, nách, bẹn, rửa vùng kín sau cùng
 6. Lau khô ngay:
    - Quấn khăn kín người và đầu
    - Thấm khô các nếp gấp
 7. Mặc tã, quần áo nhanh:
-   - Vệ sinh rốn nếu chưa rụng (K8)
+   - Vệ sinh rốn nếu chưa rụng
    - Thoa kem dưỡng nếu da khô
 
 **Lưu ý:**
@@ -298,69 +246,6 @@ Mỗi tình huống gồm 4 phần:
 - Rời tay khỏi bé dù chỉ vài giây, kể cả chậu nước rất nông
 - Tắm nước nóng, tắm lá khi chưa hỏi bác sĩ
 - Ngoáy tai, ngoáy mũi bằng tăm bông
-
-### K12. Thay tã và vệ sinh vùng kín
-1. Chuẩn bị trong tầm tay:
-   - Tã mới, khăn hoặc bông, nước ấm
-   - Kem chống hăm
-   - Không rời tay khỏi bé trên bàn thay tã
-2. Tháo tã cũ:
-   - Dùng phần sạch của tã gạt bớt phân trước
-   - Bé trai: che dương vật bằng khăn, vì bé hay tè lúc này
-3. Lau sạch bằng nước ấm:
-   - Bé gái: luôn lau từ trước ra sau
-   - Bé trai: lau dương vật, bìu, không kéo tuột da quy đầu
-   - Lau các nếp bẹn, mông
-4. Thấm khô, để thoáng 1-2 phút.
-5. Thoa kem có kẽm oxit nếu da hơi đỏ.
-6. Mặc tã mới:
-   - Bé trai: hướng dương vật xuống dưới
-   - Chưa rụng rốn: gập mép tã xuống dưới rốn
-   - Luồn vừa 2 ngón tay ở bụng là vừa
-   - Kéo diềm chống tràn ở đùi ra ngoài
-7. Rửa tay sau khi thay.
-
-**Lưu ý:**
-- Thay sau mỗi lần bé ị và khi tã ướt, thường 8-10 lần/ngày
-- Đếm tã ướt để biết bé bú đủ (K5)
-- Bé gái vài ngày đầu ra chút dịch trắng hoặc ít máu: bình thường
-- Tã có vệt hồng cam trong 3 ngày đầu: thường bình thường
-
-**Đi khám khi:**
-- Hăm đỏ, lở loét không đỡ sau 2-3 ngày (xem A10)
-- Rất ít tã ướt, nước tiểu sẫm màu
-- Phân có máu, hoặc phân bạc màu (xem A9)
-- Bé trai sưng đỏ đầu dương vật, khóc khi đi tiểu
-
-### K13. Rửa, tiệt trùng bình sữa và dụng cụ hút
-1. Tráng ngay sau mỗi lần dùng:
-   - Tháo rời bình, núm, vòng vặn, nắp
-   - Tráng nước sạch để sữa không bám lại
-2. Rửa bằng nước rửa bình em bé:
-   - Dùng chậu và cọ riêng, không rửa chung bát đĩa
-   - Cọ kỹ đáy bình, ren vặn, lỗ núm
-3. Xả lại thật sạch dưới vòi nước.
-4. Tiệt trùng:
-   - Luộc trong nồi nước sôi 5 phút, hoặc dùng máy tiệt trùng theo hướng dẫn
-   - Bé dưới 3 tháng: tiệt trùng ít nhất 1 lần/ngày
-5. Để khô tự nhiên:
-   - Úp lên giá sạch
-   - Không lau bằng khăn
-6. Khô hẳn mới cất vào hộp kín sạch.
-7. Máy hút sữa:
-   - Phễu, van, bình chứa: rửa và tiệt trùng như bình sữa sau mỗi lần hút
-   - Dây hút: chỉ rửa khi có sữa hoặc hơi nước bên trong, phơi thật khô
-   - Kiểm tra van silicon thường xuyên, rách thì thay
-
-**Lưu ý:**
-- Rửa tay trước khi hút sữa, pha sữa, cầm dụng cụ sạch
-- Thay núm khi bị nứt, dính, chảy quá nhanh, thường 2-3 tháng/lần
-- Hút sữa ở cơ quan: cất phễu đã tráng vào túi kín trong ngăn mát, về nhà rửa kỹ
-
-**Không nên:**
-- Để bình còn sữa thừa nhiều giờ mới rửa
-- Rửa chung với bát đĩa người lớn
-- Dùng khăn lau khô bình
 
 ### K14. Dỗ bé khóc (cách 5S)
 1. Kiểm tra nhu cầu trước:
@@ -493,48 +378,6 @@ Mỗi tình huống gồm 4 phần:
 - Ít tã ướt, vàng da tăng (xem A9)
 - Bé chưa lấy lại cân nặng lúc sinh sau 2 tuần
 - Nghi bé bị dính thắng lưỡi
-
-### K17. Pha sữa Glico Icreo số 0
-![5 bước pha sữa Glico Icreo số 0](img/pha-sua-icreo.svg)
-1. Rửa tay bằng xà phòng.
-   - Tiệt trùng bình, núm trước khi pha (K13)
-2. Đun sôi nước, để nguội còn khoảng 70°C.
-3. Rót nước 70°C vào bình trước, đúng lượng cần pha.
-   - Ví dụ bác sĩ dặn pha 40 ml: rót 40 ml nước
-4. Cho sữa bột vào sau:
-   - Dùng muỗng có sẵn trong hộp, gạt phẳng, không nén
-   - Cứ 20 ml nước thì 1 muỗng. Ví dụ 40 ml nước: 2 muỗng
-5. Đậy nắp, lắc cho sữa tan hết.
-6. Làm nguội dưới vòi nước lạnh khoảng 5 phút.
-   - Để nước chảy quanh thân bình, không chảy vào núm
-   - Hạ xuống còn khoảng 40-45°C
-7. Thử nhiệt độ: nhỏ vài giọt ra cổ tay, thấy ấm, không nóng là được.
-8. Xả khí núm bình rồi cho bé bú.
-   - Vặn nhẹ vòng núm cho thoát hơi, rồi vặn lại vừa chặt
-   - Cho bú theo nhịp, như bú bình sữa mẹ
-
-**Lượng sữa theo tuổi (mỗi cữ):**
-- 1-2 tuần: 3-4 muỗng, 60-80 ml, 7-8 cữ/ngày
-- 2 tuần-1 tháng: 4-5 muỗng, 80-100 ml, 7 cữ/ngày
-- 1-2 tháng: 7-8 muỗng, 140-160 ml, 6 cữ/ngày
-- 2-3 tháng: 8-9 muỗng, 160-180 ml, 6 cữ/ngày
-- 3-4 tháng: 10-11 muỗng, 200-220 ml, 5 cữ/ngày
-- 4-5 tháng: 11 muỗng, 220 ml, 5 cữ/ngày
-- 5-6 tháng: 11-12 muỗng, 220-240 ml, 4 cữ/ngày
-
-**Lưu ý:**
-- Bảng trên là lượng cho bé uống sữa công thức hoàn toàn, theo hướng dẫn của nhà sản xuất
-- Nhà mình bú mẹ là chính: chỉ pha đúng phần cần bổ sung, theo hướng dẫn của bác sĩ
-- Mỗi bé ăn khác nhau: bé no thì dừng, không ép bú hết bình
-- Pha đúng tỉ lệ 20 ml nước : 1 muỗng. Không pha đặc hơn hay loãng hơn
-- Sữa đã pha dùng trong 2 giờ. Sữa bé bú dở thì bỏ đi
-- Hộp đã mở dùng hết trong 4 tuần. Đậy kín, để nơi khô mát, không để tủ lạnh
-
-**Không nên:**
-- Pha bằng nước dưới 70°C
-- Hâm sữa bằng lò vi sóng
-- Pha sẵn để dành cho cữ sau
-- Dùng muỗng của loại sữa khác
 
 ### K18. Vận động và chơi cùng bé
 ![4 động tác vận động cho bé từ 2 tháng](img/van-dong.svg)
@@ -881,7 +724,7 @@ Mỗi tình huống gồm 4 phần:
 **Đây là gì:** Vùng da trong tã (mông, bẹn, bộ phận sinh dục) bị đỏ, rát, có khi nổi mụn nhỏ hoặc trợt da. Do da tiếp xúc lâu với nước tiểu, phân, hơi ẩm và cọ xát với tã. Thường khỏi sau vài ngày nếu giữ khô thoáng.
 
 **Làm ngay:**
-1. Thay tã ngay khi ướt hoặc bẩn, ít nhất 2-3 giờ một lần (K12).
+1. Thay tã ngay khi ướt hoặc bẩn, ít nhất 2-3 giờ một lần.
 2. Rửa mông bằng nước ấm và khăn mềm. Hạn chế khăn ướt có cồn, có hương liệu.
 3. Thấm khô (không chà xát), để mông bé thoáng khí 10-15 phút.
 4. Bôi một lớp kem có kẽm oxit thật dày, như phết bơ.
@@ -988,7 +831,7 @@ Mỗi tình huống gồm 4 phần:
 1. Rửa tay sạch trước khi chạm vào rốn.
 2. Giữ rốn khô và sạch, để hở, không băng kín.
 3. Gập mép trên của tã xuống dưới rốn để rốn không bị nước tiểu làm ướt.
-4. Nếu rốn bị dính phân hoặc nước tiểu: rửa bằng nước muối sinh lý, thấm khô (K8).
+4. Nếu rốn bị dính phân hoặc nước tiểu: rửa bằng nước muối sinh lý, thấm khô.
 5. Tắm lau người cho đến khi rốn rụng, hoặc nếu tắm chậu thì lau khô rốn ngay sau tắm.
 6. Để cuống rốn tự rụng (thường 1-3 tuần).
 
@@ -1019,7 +862,7 @@ Mỗi tình huống gồm 4 phần:
 
 **Đi khám khi:**
 - Thở nhanh
-- Rút lõm ngực (K4)
+- Rút lõm ngực
 - Sốt
 - Bú kém
 - Nghẹt mũi kéo dài trên 10 ngày
