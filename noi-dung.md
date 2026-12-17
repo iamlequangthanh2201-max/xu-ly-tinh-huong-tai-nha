@@ -101,22 +101,6 @@ Mỗi tình huống gồm 4 phần:
 - Bố mẹ nên học một lớp sơ cứu thực hành
 - Đọc khác rất xa làm thật
 
-### K7. Quấn bé
-1. Trải khăn hình thoi, gấp góc trên xuống 15 cm.
-2. Đặt bé nằm ngửa, vai ngang mép gấp.
-3. Quấn tay phải:
-   - Giữ tay thẳng dọc thân
-   - Kéo góc phải qua người, nhét dưới lưng
-4. Gấp góc dưới lên:
-   - Để chân bé co và dạng được
-   - Không ép thẳng chân, tránh loạn sản khớp háng
-5. Quấn tay trái tương tự.
-6. Kiểm tra: luồn vừa 2-3 ngón tay ở ngực.
-
-**Lưu ý:**
-- Chỉ quấn bé chưa biết lẫy
-- Ngừng quấn khi bé có dấu hiệu lẫy (khoảng 2-4 tháng)
-
 ### K9. Tập cho bé tự ngủ
 1. Canh thời gian thức theo tháng tuổi.
    - Sơ sinh: 45-60 phút
@@ -128,7 +112,7 @@ Mỗi tình huống gồm 4 phần:
    - Cho ngủ ngay, đừng đợi bé khóc to
 3. Làm nếp ngủ giống nhau mỗi lần:
    - Thay tã
-   - Mặc nhộng hoặc quấn (K7)
+   - Mặc nhộng hoặc quấn
    - Tắt đèn, bật tiếng ồn trắng
 4. Phòng mát vừa, khoảng 26-28°C.
    - Gáy bé ấm, không mồ hôi là vừa
@@ -254,7 +238,7 @@ Mỗi tình huống gồm 4 phần:
    - Sợi tóc quấn chặt ngón tay, ngón chân
    - Sốt (K3)
 2. Quấn (Swaddle):
-   - Quấn bé (K7) hoặc mặc nhộng
+   - Quấn bé hoặc mặc nhộng
 3. Bế nghiêng (Side):
    - Bế bé nằm nghiêng hoặc nằm sấp dọc cẳng tay
    - Chỉ khi bế. Đặt xuống ngủ luôn nằm ngửa
@@ -605,7 +589,7 @@ Mỗi tình huống gồm 4 phần:
 - **Bế vác vai:** đầu bé tựa vai bố mẹ, một tay đỡ mông, một tay vỗ nhẹ lưng. Giúp bé ợ hơi nhanh
 - **Bế úp bụng:** bé nằm sấp dọc cẳng tay, đầu hướng ra phía bàn tay, tay kia đỡ lưng. Áp lực nhẹ lên bụng giúp đỡ đau, đẩy hơi
 - **Ôm ngang, đung đưa:** bế bé nằm ngang áp sát người, đung đưa nhẹ, đều
-- **Quấn khăn:** quấn gọn tay chân (K7), bé bớt giật mình, bớt khóc
+- **Quấn khăn:** quấn gọn tay chân, bé bớt giật mình, bớt khóc
 - Bế úp bụng chỉ dùng khi đang bế. Đặt xuống ngủ luôn cho bé nằm ngửa
 
 **Massage bụng giảm colic:**
@@ -933,7 +917,7 @@ Mỗi tình huống gồm 4 phần:
 **Đây là gì:** Đang ngủ, bé bỗng giật nảy người, dang hai tay ra rồi co lại, có khi tỉnh dậy khóc. Đây là phản xạ Moro, có ở mọi trẻ sơ sinh khỏe mạnh, thường hết khi bé 3-6 tháng. Bé cũng hay vặn mình, rặn è è, cử động lung tung khi ngủ nông, đều là bình thường.
 
 **Làm ngay:**
-1. Quấn bé (K7).
+1. Quấn bé.
 2. Khi đặt bé xuống: hạ lưng bé xuống trước, đầu xuống sau cùng, thật chậm.
 3. Sau khi đặt xuống, giữ nhẹ tay lên ngực bé vài giây rồi mới rút tay ra.
 4. Dùng tiếng ồn trắng đều đều để át tiếng động bất chợt.

@@ -78,7 +78,6 @@ KEYWORDS = {
     "K3": "đo nhiệt độ, nhiệt kế, cặp nhiệt",
     "K5": "mất nước, tã ướt, thóp lõm",
     "K6": "hóc, dị vật, sơ cứu, nghẹt thở, vỗ lưng ấn ngực",
-    "K7": "quấn, quấn chũn, quấn khăn",
     "K11": "tắm, tắm bé, tắm lau, gội đầu, nước tắm, sữa tắm",
     "K14": "dỗ bé, khóc, 5S, quấy, nín, ru, ti giả",
     "K18": "vận động, chơi, trò chơi, lăn người, lật, nắm vòng, lắc gối, dõi theo, bong bóng, giấu đồ, lăn bóng, phát triển, mốc phát triển",
@@ -92,7 +91,7 @@ KEYWORDS = {
 SKILL_ICON = {
     "K1": ("🫧", "--blue"), "K2": ("👃", "--mint"), "K3": ("🌡️", "--orange"),
     "K5": ("💧", "--teal"), "K6": ("🚑", "--red"),
-    "K7": ("🧣", "--purple"), "K9": ("😴", "--indigo"),
+    "K9": ("😴", "--indigo"),
     "K10": ("🌗", "--yellow"), "K11": ("🛁", "--teal"),
     "K14": ("🤗", "--pink"), "K15": ("🧸", "--orange"), "K16": ("🤱", "--pink"), "K18": ("🤸", "--green"),
 }
@@ -102,7 +101,7 @@ SKILL_GROUPS = [
     dict(icon="🛁", title="Chăm sóc hằng ngày", items=["K11", "K2"]),
     dict(icon="🤸", title="Vận động và chơi", items=["K18", "K15"]),
     dict(icon="🍼", title="Bú và bình sữa", items=["K16", "K1"]),
-    dict(icon="😴", title="Ngủ và dỗ bé", items=["K14", "K7", "K9", "K10"]),
+    dict(icon="😴", title="Ngủ và dỗ bé", items=["K14", "K9", "K10"]),
     dict(icon="🩺", title="Sức khỏe và sơ cứu", items=["K3", "K5", "K6"]),
 ]
 
@@ -113,7 +112,6 @@ SKILL_SHORT = {
     "K3": "Cách đo nhiệt độ",
     "K5": "Kiểm tra mất nước",
     "K6": "Sơ cứu hóc dị vật",
-    "K7": "Cách quấn bé",
     "K9": "Tập cho bé tự ngủ",
     "K10": "Phân biệt ngày đêm",
     "K11": "Cách tắm cho bé",

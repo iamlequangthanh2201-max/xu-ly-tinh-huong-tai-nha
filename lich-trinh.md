@@ -175,7 +175,7 @@ Cách viết một dòng lịch: `- 06:30 | loại | nội dung`. Các loại: t
 - 17:30 | bu | Thay tã, bú mẹ. Chiều tối bé hay đòi bú liên tục nhiều cữ sát nhau, đây là bình thường
 - 18:15 | ngu | Giấc ngắn
 - 19:30 | bu | Bú mẹ cữ tối, thay tã
-- 20:15 | ngu | Ngủ đêm: phòng tối, quấn bé (K7), ru / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
+- 20:15 | ngu | Ngủ đêm: phòng tối, quấn bé, ru / Trò chuyện: Hát ru nhỏ nhẹ, cùng một bài mỗi tối
 
 **Ban đêm:**
 - 20:30 | ngu | Mẹ: đi ngủ ngay sau cữ bú tối / Bố: trông bé, rửa bình, chuẩn bị tã, nước uống cho mẹ
