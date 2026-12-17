@@ -6,11 +6,23 @@
 const NGAY_SINH = "" // ví dụ "2026-11-15"
 
 const APP = "https://iamlequangthanh2201-max.github.io/xu-ly-tinh-huong-tai-nha/"
+
+// Bấm vào widget thì mở app Sunny time đã cài ở màn hình chính. iOS không cho
+// widget mở thẳng một web app, nên đi vòng qua Shortcut tên "Sunny time" chỉ có
+// một bước Open App. Chưa tạo Shortcut thì đổi dòng này thành: const MO_APP = APP
+const MO_APP = "shortcuts://run-shortcut?name=Sunny%20time"
+
+// emoji và màu của từng loại mốc, lấy đúng bảng màu của app (sáng, tối)
 const KIND = {
-  thuc: ["☀️", "Thức dậy"], bu: ["🤱", "Bú mẹ"], binh: ["🍼", "Bú bình sữa mẹ"],
-  dem: ["🌙", "Cữ đêm"], an: ["🥣", "Ăn"], choi: ["🧸", "Chơi"], ngoai: ["🌳", "Ra ngoài"],
-  ngu: ["😴", "Ngủ"], tam: ["🛁", "Tắm"], vesinh: ["🧼", "Vệ sinh"], hut: ["💧", "Hút sữa"]
+  thuc: ["☀️", "#FF9500", "#FF9F0A"], bu: ["🤱", "#FF2D55", "#FF375F"],
+  binh: ["🍼", "#007AFF", "#0A84FF"], dem: ["🌙", "#5856D6", "#5E5CE6"],
+  an: ["🥣", "#34C759", "#30D158"], choi: ["🧸", "#FF9500", "#FF9F0A"],
+  ngoai: ["🌳", "#00C7BE", "#63E6E2"], ngu: ["😴", "#AF52DE", "#BF5AF2"],
+  tam: ["🛁", "#30B0C7", "#40C8E0"], vesinh: ["🧼", "#A2845E", "#AC8E68"],
+  hut: ["💧", "#30B0C7", "#40C8E0"]
 }
+const INK = Color.dynamic(new Color("#000000"), new Color("#FFFFFF"))
+const SUB = Color.dynamic(new Color("#3C3C43", 0.6), new Color("#EBEBF5", 0.6))
 
 // Giai đoạn theo tuổi, giống app: 2 tuần đầu, tuần 3-4, rồi từng tháng (tối đa 12)
 function stageKey(dob, now) {
@@ -39,6 +51,10 @@ function nowNext(items, now) {
 async function loadData() {
   const fm = FileManager.local()
   const path = fm.joinPath(fm.documentsDirectory(), "sunny-time-schedule.json")
+  // bản đã lưu còn mới thì dùng luôn: widget làm mới nhanh, không chờ mạng
+  if (fm.fileExists(path) && Date.now() - fm.modificationDate(path).getTime() < 12 * 3600 * 1000) {
+    return JSON.parse(fm.readString(path))
+  }
   try {
     const req = new Request(APP + "schedule.json")
     req.timeoutInterval = 10
@@ -51,15 +67,30 @@ async function loadData() {
   }
 }
 
-function row(w, label, slot, color) {
+// một hàng giống thẻ "Bây giờ / Tiếp theo" của app: tròn màu, dòng phụ, dòng chính
+function row(w, label, slot) {
   const k = KIND[slot.k] || KIND.choi
-  const head = w.addText(label + " · " + slot.t + " · " + k[1])
-  head.font = Font.semiboldSystemFont(11)
-  head.textColor = color
-  const body = w.addText(k[0] + " " + slot.text)
-  body.font = Font.systemFont(14)
-  body.textColor = Color.dynamic(new Color("#000000"), new Color("#FFFFFF"))
-  body.lineLimit = 2
+  const r = w.addStack()
+  r.centerAlignContent()
+  const ico = r.addStack()
+  ico.size = new Size(34, 34)
+  ico.cornerRadius = 17
+  ico.backgroundColor = Color.dynamic(new Color(k[1], 0.16), new Color(k[2], 0.22))
+  ico.centerAlignContent()
+  ico.addSpacer()
+  ico.addText(k[0]).font = Font.systemFont(16)
+  ico.addSpacer()
+  r.addSpacer(11)
+  const main = r.addStack()
+  main.layoutVertically()
+  main.spacing = 1
+  const sub = main.addText(label + " · " + slot.t)
+  sub.font = Font.systemFont(11)
+  sub.textColor = SUB
+  const title = main.addText(slot.text)
+  title.font = Font.semiboldSystemFont(14)
+  title.textColor = INK
+  title.lineLimit = 2
 }
 
 const now = new Date()
@@ -77,21 +108,46 @@ const key = stageKey(NGAY_SINH, now)
 const stage = data.stages.find(s => s.key === key) || data.stages[0]
 const r = nowNext(stage.items, now)
 
+// thời điểm bắt đầu mốc kế tiếp, tính đúng tới giây để đồng hồ đếm ngược chạy khớp
+const target = new Date(now)
+target.setSeconds(0, 0)
+target.setMinutes(target.getMinutes() + r.wait)
+
 const w = new ListWidget()
-w.backgroundColor = Color.dynamic(new Color("#F2F2F7"), new Color("#1C1C1E"))
-w.url = APP + "#/lich-trinh/" + stage.key
-const title = w.addText("🌻 Sunny time · " + stage.name)
-title.font = Font.boldSystemFont(12)
-title.textColor = new Color("#E08A1E")
+w.backgroundColor = Color.dynamic(new Color("#FFFFFF"), new Color("#1C1C1E"))
+w.setPadding(14, 14, 14, 14)
+w.url = MO_APP
+
+const head = w.addStack()
+head.centerAlignContent()
+const brand = head.addText("🌻 Sunny time")
+brand.font = Font.boldSystemFont(12)
+brand.textColor = new Color("#E08A1E")
+head.addSpacer()
+const stageName = head.addText(stage.name)
+stageName.font = Font.mediumSystemFont(11)
+stageName.textColor = SUB
+
+w.addSpacer(10)
+row(w, "Bây giờ", r.cur)
+w.addSpacer(8)
+row(w, "Tiếp theo", r.next)
 w.addSpacer(6)
-row(w, "Bây giờ", r.cur, new Color("#007AFF"))
-w.addSpacer(6)
-row(w, "Tiếp theo", r.next, Color.gray())
-const left = w.addText("còn " + (r.wait >= 60 ? Math.floor(r.wait / 60) + " giờ " : "") + (r.wait % 60) + " phút")
-left.font = Font.systemFont(11)
-left.textColor = Color.gray()
-// làm mới đúng lúc chuyển sang mốc tiếp theo (iOS có thể trễ vài phút)
-w.refreshAfterDate = new Date(now.getTime() + r.wait * 60000)
+
+// đồng hồ đếm ngược do iOS tự chạy từng giây, không cần widget vẽ lại
+const foot = w.addStack()
+foot.addSpacer(45)
+const label = foot.addText("còn ")
+label.font = Font.systemFont(11)
+label.textColor = SUB
+const timer = foot.addDate(target)
+timer.applyTimerStyle()
+timer.font = Font.mediumSystemFont(11)
+timer.textColor = SUB
+foot.addSpacer()
+
+// vẽ lại khi sang mốc mới, và tối đa 10 phút một lần để hai dòng trên không bị cũ
+w.refreshAfterDate = new Date(Math.min(target.getTime(), now.getTime() + 600000))
 
 if (config.runsInWidget) Script.setWidget(w)
 else await w.presentMedium()
